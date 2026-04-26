@@ -1,0 +1,117 @@
+:root {
+    --primary-bg: #fdfcf0; /* Japon kağıdı rengi */
+    --nav-bg: #2c3e50;
+    --accent-red: #e74c3c;
+    --text-color: #333;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--primary-bg);
+    color: var(--text-color);
+    margin: 0;
+    display: flex;
+}
+
+/* Sol Menü */
+.side-nav {
+    width: 250px;
+    height: 100vh;
+    background: var(--nav-bg);
+    color: white;
+    position: fixed;
+    padding-top: 20px;
+}
+
+.logo {
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #444;
+}
+
+.side-nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+.side-nav ul li a {
+    display: block;
+    padding: 15px 25px;
+    color: #bdc3c7;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.side-nav ul li a:hover {
+    background: #34495e;
+    color: white;
+    padding-left: 35px;
+}
+
+/* İçerik */
+.content {
+    margin-left: 250px;
+    padding: 40px;
+    max-width: 900px;
+}
+
+header h1 {
+    color: var(--accent-red);
+    font-size: 2.5rem;
+    margin-bottom: 0;
+}
+
+.info-card {
+    background: white;
+    padding: 20px;
+    border-left: 5px solid var(--accent-red);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin: 20px 0;
+}
+
+/* Kartlar ve Grid */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.card {
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+.blue { background-color: #3498db; }
+.green { background-color: #27ae60; }
+.orange { background-color: #f39c12; }
+.red { background-color: #e74c3c; }
+
+.video-container {
+    margin-top: 20px;
+    border: 10px solid #fff;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}.image-wrapper {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.main-img, .sub-img, .diagram-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.main-img {
+    max-height: 400px;
+}
+
+.diagram-img {
+    border: 2px solid #ddd;
+    padding: 10px;
+    background: white;
+} 
